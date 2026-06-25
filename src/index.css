@@ -1,0 +1,23 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  margin: 10px;
+}
+
+a{
+  text-decoration: none;
+}
+
+input{
+  display: block;
+  margin-bottom: 10px;
+}
+
+tr,th,td{
+  border: 1px solid #ccc;
+  padding: 12px;
+}
+table{
+  border-collapse: collapse;
+}
